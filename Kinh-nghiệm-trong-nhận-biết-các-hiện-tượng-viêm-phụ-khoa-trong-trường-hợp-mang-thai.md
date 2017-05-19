@@ -10,6 +10,7 @@ Một trong những dấu triệu mắc phải nấm phụ khoa trong trường 
 – Dịch tiết âm hộ thất thường 
 
 Dịch tiết âm đạo thường tình không có mùi hôi, có màu hơi trắng và thường góp mặt vào các ngày rụng trứng tại giữa những chu kì kinh nguyệt .
+![](http://phukhoa497.com/wp-content/uploads/2017/02/chay-mau-bat-thuong-giua-ky-kinh-la-gi.jpg)
 
 khi , dịch tiết âm đạo tăng nhiều không bình thường , có màu bào chế khác lạ như  màu vàng, xanh kèm mủ hoặc lẫn máu, có mùi khó chịu… thì có thể đó là dấu hiệu nấm phụ khoa trong trường hợp mang thai .
 Xem thêm : [bệnh viêm phụ khoa](http://phukhoa497.com/viem-phu-khoa-nguyen-nhan-va-huong-dieu-tri.html)
