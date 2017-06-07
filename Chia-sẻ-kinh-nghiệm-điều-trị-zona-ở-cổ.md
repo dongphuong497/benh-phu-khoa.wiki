@@ -9,6 +9,7 @@ Theo một vài bác sĩ chuyên khoa da liễu, chứng bệnh zona thần kinh
 -Do hệ miễn dịch suy yếu vì lão hóa: đối với các cơ thể độ tuổi ngoài 50 có hệ miễn nhiễm suy yếu, mất khả năng ức chế một vài virut dẫn đến hội chứng bệnh nên nguy cơ bị căn bệnh zona tại trên cổ là rất cao.
 
 -Do hệ miễn dịch chưa hoàn thiện: những trẻ em đã từng bị hội chứng bệnh thủy đậu thì có thể bị bệnh lý zona rất lớn vì bé có hệ miễn nhiễm chưa hoàn thiện, nên chẳng thể chống lại sự tái sinh hoạt của một số virut gây nên hội chứng zona thần kinh.
+![](http://chuabenhdalieu.vn/wp-content/uploads/2017/06/di-ung-da-dau-dieu-can-biet.jpg)
 
 -Do stress: các cơ thể làm việc găng liên tiếp trong thời gian dài, cơ thể mỏi mệt khiến cho hệ miễn dịch suy yếu đây là điều kiện thuận tiện cho virut sinh hoạt trở lại, phát hội chứng bệnh.
 
