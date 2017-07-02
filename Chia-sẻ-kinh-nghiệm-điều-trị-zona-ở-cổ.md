@@ -23,7 +23,7 @@ các chuyên gia cũng cho biết, để chữa bệnh zona thần kinh tại c�
 
 Rau sam là loài cây mọc hoang tại các bờ ruộng, vườn nhà người ta vẫn sử dụng làm món ăn uống và chữa những bệnh lý bình thường. Rau sam có nhiều vitamin và omega 3 rất tốt cho thân thể. Đông y nghĩ rằng rau sam có tính mát giúp thanh nhiệt, giảm đau, giải độc, lợi tiểu.
 
-phương pháp trị [http://chuabenhdalieu.vn/mot-so-dieu-thiet-yeu-nen-biet-ve-benh-zona-than-kinh.html](bệnh zona) thần kinh ở cổ bằng rau sam như sau: Rau sam giã nát vắt lấy nước cốt rồi tăng cường chút băng phiến vào trộn đều, bôi lên chỗ mắc zona, hàng ngày 3-4 lần. Nếu không có băng phiến, bạn có khả năng dùng lá đại bi thay thế. Một phương pháp khác là bạn nhan sắc rau sam, ý dĩ nhân mỗi loại 30g, lấy nước uống cũng chữa trị rất hiệu nghiệm
+phương pháp trị [bệnh zona](http://chuabenhdalieu.vn/mot-so-dieu-thiet-yeu-nen-biet-ve-benh-zona-than-kinh.html) thần kinh ở cổ bằng rau sam như sau: Rau sam giã nát vắt lấy nước cốt rồi tăng cường chút băng phiến vào trộn đều, bôi lên chỗ mắc zona, hàng ngày 3-4 lần. Nếu không có băng phiến, bạn có khả năng dùng lá đại bi thay thế. Một phương pháp khác là bạn nhan sắc rau sam, ý dĩ nhân mỗi loại 30g, lấy nước uống cũng chữa trị rất hiệu nghiệm
 
 -Lá sung
 
@@ -42,4 +42,4 @@ dùng một nắm lá cây hổ ngươi, giã nát, đắp vào chỗ bị căn 
 -Mơ leo
 
 dùng cành lá mơ leo giã nát, xát vào chỗ mắc phải căn bệnh, ngày vài lần hội chứng zona thần kinh sẽ mau chóng thuyên giảm.
-Còn băn khoăn về [http://chuabenhdalieu.vn](bệnh da liễu) hãy liên hệ ngay với chúng tôi
+Còn băn khoăn về [bệnh da liễu](http://chuabenhdalieu.vn) hãy liên hệ ngay với chúng tôi
